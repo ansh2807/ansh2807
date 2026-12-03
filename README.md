@@ -51,6 +51,7 @@ I build security *into* things from the first commit, rather than bolting it on 
 
 Real, shipped software — not slideware:
 
+- **[BlueRed](https://github.com/ansh2807/project-bluered)** — voice-first Windows AI assistant that switches between GPT, Gemini and Claude by task and credit budget.
 - **[Keyforge](https://github.com/ansh2807/keyforge)** — self-hosted software licensing & authentication (Ed25519-signed, Argon2id, SDKs for 5 languages).
 - **[PDF Studio](https://github.com/ansh2807/pdf-studio)** — a full browser PDF editor with a self-hosted engine; nothing leaves your server.
 - **[Scribe Studio](https://github.com/ansh2807/scribe-studio)** — local transcription with Indic-language routing, plus a video editor & target-size compressor.
@@ -92,7 +93,17 @@ Currently: shipping and hardening the four tools above, sharpening the security 
 <tr>
 <td width="50%" valign="top">
 
-### 01 / [Keyforge](https://github.com/ansh2807/keyforge)
+### 01 / [BlueRed](https://github.com/ansh2807/project-bluered)
+**Say it. It's done.**
+
+A voice-first Windows assistant that routes every request between GPT, Gemini and Claude by task and credit budget — offline wake word, background research & coding agents, WhatsApp, email, and memory.
+
+`TypeScript` · `Electron` · `Multi-model routing`
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / [Keyforge](https://github.com/ansh2807/keyforge)
 **Your software. Your keys.**
 
 Licensing, authentication, device control, and Ed25519-signed client responses — all on your own infrastructure.
@@ -100,9 +111,11 @@ Licensing, authentication, device control, and Ed25519-signed client responses �
 `TypeScript` · `Next.js` · `PostgreSQL`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 02 / [PDF Studio](https://github.com/ansh2807/pdf-studio)
+### 03 / [PDF Studio](https://github.com/ansh2807/pdf-studio)
 **A better home for your documents.**
 
 Browser-based PDF editing with a self-hosted engine for OCR, conversion, redaction, and password recovery.
@@ -110,11 +123,9 @@ Browser-based PDF editing with a self-hosted engine for OCR, conversion, redacti
 `React` · `Python` · `Docker`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 03 / [Scribe Studio](https://github.com/ansh2807/scribe-studio)
+### 04 / [Scribe Studio](https://github.com/ansh2807/scribe-studio)
 **Every voice. Every frame.**
 
 Local transcription with Indian-language routing, media editing, and target-size compression — no cloud.
@@ -122,9 +133,11 @@ Local transcription with Indian-language routing, media editing, and target-size
 `React` · `Python` · `FFmpeg`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 04 / [Omniscope](https://github.com/ansh2807/omniscope)
+### 05 / [Omniscope](https://github.com/ansh2807/omniscope)
 **Follow the evidence.**
 
 Creator & website intelligence with inspectable sources, scored dimensions, and shareable reports.
@@ -132,11 +145,9 @@ Creator & website intelligence with inspectable sources, scored dimensions, and 
 `Python` · `FastAPI` · `Playwright`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 05 / [Creative UI](https://github.com/ansh2807/creative-ui)
+### 06 / [Creative UI](https://github.com/ansh2807/creative-ui)
 **Interfaces with a point of view.**
 
 A frontend design skill with motion effects, project starters, and visual checks.
@@ -146,9 +157,11 @@ A frontend design skill with motion effects, project starters, and visual checks
 [See it in motion →](https://ansh2807.github.io/creative-ui/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 06 / [PhantomResume](https://github.com/ansh2807/phantom-resume)
+### 07 / [PhantomResume](https://github.com/ansh2807/phantom-resume)
 **See the document behind the resume.**
 
 Resume prompt-injection toolkit for controlled ATS testing. Explore metadata, hidden text, images, QR codes, audio, and font channels with local verification and PDF export.
@@ -156,11 +169,9 @@ Resume prompt-injection toolkit for controlled ATS testing. Explore metadata, hi
 `Python` · `DOCX / PDF` · `ATS research`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 07 / [Aether](https://github.com/ansh2807/aether)
+### 08 / [Aether](https://github.com/ansh2807/aether)
 **The task survives when the model does not.**
 
 A deterministic orchestrator for multi-agent AI work, with persistent checkpoints, structured handoffs, provider failover, and artifact verification behind an OpenAI-compatible endpoint.
